@@ -1,14 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Html x Javascript</title>
 </head>
+
 <body>
     <h1 id="aspa"></h1>
     <script>
-        
+        let yas = prompt('Yasinizi daxil edin')
+        let netice = document.getElementById('aspa')
+
+        if (yas > 65) {
+            netice.innerHTML = 'Siz pensianersiniz oturun evde'
+        }
+        else if (yas > 45) {
+            netice.innerHTML = 'Siz artiq get gede az islemelisiniz.'
+        }
+        else if (yas > 25) {
+            netice.innerHTML = 'Sizin islemek vaxti geldi'
+        }
+        else if (yas > 17) {
+            netice.innerHTML = 'Siz universitete gedirsiniz'
+        }
+        else if (yas > 7) {
+            netice.innerHTML = 'Siz mektebe getmelisiniz'
+        } else {
+            netice.innerHTML = 'Siz hele bagcadasiniz'
+        }
     </script>
 </body>
+
 </html>
